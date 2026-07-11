@@ -1,0 +1,1 @@
+/* File deleted as requested. IndustrialGeneratorVisualCard component removed. */

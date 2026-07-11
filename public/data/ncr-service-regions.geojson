@@ -1,0 +1,138 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "delhi",
+      "properties": {
+        "name": "Delhi",
+        "label": "DELHI NCT",
+        "description": "Primary service base supplying major corporate sectors, government grids, and emergency residential setups."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.05, 28.42],
+            [76.92, 28.50],
+            [76.84, 28.58],
+            [76.86, 28.70],
+            [76.95, 28.82],
+            [77.08, 28.88],
+            [77.15, 28.85],
+            [77.22, 28.72],
+            [77.32, 28.74],
+            [77.35, 28.62],
+            [77.32, 28.55],
+            [77.26, 28.48],
+            [77.18, 28.41],
+            [77.05, 28.42]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gurugram",
+      "properties": {
+        "name": "Gurugram",
+        "label": "GURUGRAM DISTRICT",
+        "description": "IT hubs, corporate towers, and commercial high-rises served with standby power plants."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.80, 28.25],
+            [76.68, 28.38],
+            [76.75, 28.48],
+            [76.88, 28.52],
+            [76.92, 28.50],
+            [77.05, 28.42],
+            [77.10, 28.41],
+            [77.08, 28.35],
+            [76.95, 28.22],
+            [76.80, 28.25]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "faridabad",
+      "properties": {
+        "name": "Faridabad",
+        "label": "FARIDABAD DISTRICT",
+        "description": "Heavy manufacturing units and industrial sectors backed by high-capacity generator hire."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.18, 28.41],
+            [77.26, 28.48],
+            [77.32, 28.45],
+            [77.38, 28.42],
+            [77.40, 28.32],
+            [77.35, 28.18],
+            [77.20, 28.20],
+            [77.15, 28.28],
+            [77.18, 28.41]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ghaziabad",
+      "properties": {
+        "name": "Ghaziabad",
+        "label": "GHAZIABAD DISTRICT",
+        "description": "Commercial warehouses, retail zones, and industrial facilities supported with rapid maintenance."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.32, 28.74],
+            [77.35, 28.82],
+            [77.52, 28.80],
+            [77.62, 28.72],
+            [77.58, 28.65],
+            [77.48, 28.62],
+            [77.35, 28.62],
+            [77.32, 28.74]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gautambuddhanagar",
+      "properties": {
+        "name": "Gautam Buddha Nagar",
+        "label": "GAUTAM BUDDHA NAGAR",
+        "description": "Covers Noida and Greater Noida commercial centers, tech parks, and residential zones."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.32, 28.55],
+            [77.35, 28.62],
+            [77.48, 28.62],
+            [77.58, 28.65],
+            [77.65, 28.58],
+            [77.72, 28.48],
+            [77.65, 28.22],
+            [77.50, 28.25],
+            [77.40, 28.32],
+            [77.38, 28.42],
+            [77.32, 28.45],
+            [77.32, 28.55]
+          ]
+        ]
+      }
+    }
+  ]
+}
